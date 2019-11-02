@@ -1,1 +1,1 @@
-Sidebar
+[Some Page](Some Page)
