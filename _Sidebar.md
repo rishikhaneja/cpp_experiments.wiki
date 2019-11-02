@@ -1,1 +1,1 @@
-[Some Page](Some Page)
+[Some Page](https://github.com/rishikhaneja/cpp_experiments/wiki/Some-page)
